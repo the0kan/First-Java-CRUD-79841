@@ -6,9 +6,9 @@ A simple Java desktop application developed for the First Java CRUD assignment.
 
 | Information | Details |
 |-------------|---------|
-| Name | Okan |
+| Name | Okan Ozkan |
 | Student ID | 79841 |
-| GitHub | [the0kan](https://github.com/the0kan) |
+| GitHub | [vistula-team-project-79841](https://github.com/vistula-team-project-79841) |
 | Project | First-Java-CRUD |
 | Date | October 2026 |
 
@@ -108,11 +108,11 @@ Both students review and merge the received contributions.
 
 ## Author
 
-**Okan**
+**Okan Ozkan**
 
 **Student ID:** 79841
 
-**GitHub:** [@the0kan](https://github.com/the0kan)
+**GitHub:** [@vistula-team-project-79841](https://github.com/vistula-team-project-79841)
 
 ## Assignment Information
 
