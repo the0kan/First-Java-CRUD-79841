@@ -55,11 +55,11 @@ Java JDK 17 or newer must be installed.
 
 ### 1. Clone the Repository
 
-Run: `git clone https://github.com/the0kan/First-Java-CRUD.git`
+Run: `git clone https://github.com/the0kan/First-Java-CRUD-79841.git`
 
 ### 2. Open the Project
 
-Run: `cd First-Java-CRUD`
+Run: `cd First-Java-CRUD-79841`
 
 ### 3. Compile the Application
 
